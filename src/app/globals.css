@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: 40 30% 98%; /* HSL equivalent of #FAF9F6 */
+  --foreground: 220 40% 10%;
+  
+  --primary: 211 73% 15%; /* #0A2540 */
+  --primary-foreground: 0 0% 100%;
+  
+  --accent: 170 100% 42%; /* #00D4B2 */
+  --accent-foreground: 211 73% 15%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 220 40% 10%;
+  
+  --border: 220 15% 92%;
+  --ring: 211 73% 15%;
+}
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-border: hsl(var(--border));
+  --color-ring: hsl(var(--ring));
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Custom linear shadows & glassmorphism utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.premium-border {
+  border: 1px solid rgba(10, 37, 64, 0.08);
+}
